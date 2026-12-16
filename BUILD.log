@@ -1,0 +1,70 @@
+--------------- Build Started: 12/15/2026 11:39:34 Project: ErikaOS_First_Setup_Proj, Configuration: ARM GCC 5.4-2016-q2-update Debug ---------------
+The code generation step is up to date.
+arm-none-eabi-gcc.exe -c source\bsw\ReactionGame.c -o .\CortexM3\ARM_GCC_541\Debug\ReactionGame.o -mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=.\CortexM3\ARM_GCC_541\Debug/ReactionGame.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og
+In file included from Generated_Source\PSoC5/cyfitter_cfg.h:20:0,
+                 from Generated_Source\PSoC5/project.h:17,
+                 from source\bsw\ReactionGame.h:79,
+                 from source\bsw\ReactionGame.c:26:
+Generated_Source\PSoC5/cytypes.h:1290:0: warning: "LO8" redefined
+ #define LO8(x)                  ((uint8) ((x) & 0xFFu))
+ ^
+In file included from source\bsw\ReactionGame.h:78:0,
+                 from source\bsw\ReactionGame.c:26:
+source\bsw\global.h:306:0: note: this is the location of the previous definition
+  # define LO8(x)   ((uint8_t) ((x) & 0xFFu))
+ ^
+In file included from Generated_Source\PSoC5/cyfitter_cfg.h:20:0,
+                 from Generated_Source\PSoC5/project.h:17,
+                 from source\bsw\ReactionGame.h:79,
+                 from source\bsw\ReactionGame.c:26:
+Generated_Source\PSoC5/cytypes.h:1291:0: warning: "HI8" redefined
+ #define HI8(x)                  ((uint8) ((uint16)(x) >> 8))
+ ^
+In file included from source\bsw\ReactionGame.h:78:0,
+                 from source\bsw\ReactionGame.c:26:
+source\bsw\global.h:311:0: note: this is the location of the previous definition
+  # define HI8(x)   ((uint8_t) ((uint16_t)(x) >> 8))
+ ^
+In file included from Generated_Source\PSoC5/cyfitter_cfg.h:20:0,
+                 from Generated_Source\PSoC5/project.h:17,
+                 from source\bsw\ReactionGame.h:79,
+                 from source\bsw\ReactionGame.c:26:
+Generated_Source\PSoC5/cytypes.h:1294:0: warning: "LO16" redefined
+ #define LO16(x)                 ((uint16) ((x) & 0xFFFFu))
+ ^
+In file included from source\bsw\ReactionGame.h:78:0,
+                 from source\bsw\ReactionGame.c:26:
+source\bsw\global.h:316:0: note: this is the location of the previous definition
+  # define LO16(x)   ((uint16_t) ((x) & 0xFFFFu))
+ ^
+In file included from Generated_Source\PSoC5/cyfitter_cfg.h:20:0,
+                 from Generated_Source\PSoC5/project.h:17,
+                 from source\bsw\ReactionGame.h:79,
+                 from source\bsw\ReactionGame.c:26:
+Generated_Source\PSoC5/cytypes.h:1295:0: warning: "HI16" redefined
+ #define HI16(x)                 ((uint16) ((uint32)(x) >> 16))
+ ^
+In file included from source\bsw\ReactionGame.h:78:0,
+                 from source\bsw\ReactionGame.c:26:
+source\bsw\global.h:321:0: note: this is the location of the previous definition
+  # define HI16(x)   ((uint16_t) ((uint32_t)(x) >> 16))
+ ^
+source\bsw\ReactionGame.c: In function 'FuncTask_Button_Pressed':
+source\bsw\ReactionGame.c:263:52: warning: format '%d' expects argument of type 'int', but argument 4 has type 'long unsigned int' [-Wformat=]
+                 snprintf(myString,sizeof(myString),"\r\nReaction time in ms: %d\r\n",stopTime-startTime);
+                                                    ^
+source\bsw\ReactionGame.c:263:52: warning: format '%d' expects argument of type 'int', but argument 4 has type 'long unsigned int' [-Wformat=]
+source\bsw\ReactionGame.c:293:49: warning: format '%d' expects argument of type 'int', but argument 5 has type 'long unsigned int' [-Wformat=]
+             snprintf(myString, sizeof(myString),"Game is finished. %d rounds are done\r\nAverage Time: %d.%d",MAX_NUMBER_OF_ROUNDS,wholeMS/1000,wholeMS%1000);
+                                                 ^
+source\bsw\ReactionGame.c:293:49: warning: format '%d' expects argument of type 'int', but argument 6 has type 'long unsigned int' [-Wformat=]
+source\bsw\ReactionGame.c:293:49: warning: format '%d' expects argument of type 'int', but argument 5 has type 'long unsigned int' [-Wformat=]
+source\bsw\ReactionGame.c:293:49: warning: format '%d' expects argument of type 'int', but argument 6 has type 'long unsigned int' [-Wformat=]
+arm-none-eabi-ar.exe -rs .\CortexM3\ARM_GCC_541\Debug\ErikaOS_First_Setup_Proj.a .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_activate.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_alcancel.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_alget.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_algetbase.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_alsetabs.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_alsetrel.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_altick.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_chaintas.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_evclear.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_evget.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_evset.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_evwait.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_force_schedule.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_getcountervalue.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_getelapsedvalue.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_gettaskid.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_gettaskstate.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_iparam.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_irqendin.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_lockres.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_lookup.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_rq_exchg.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_rq_first.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_rq_inser.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_schedule.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_semgetvalue.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_sempost.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_semtrywait.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_semwait.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_shtdown.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_startos.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_terminat.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_thendin.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_tnterm.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_tstub.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_ulockallres.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_ulockres.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_cortex_mx_ee_context.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_cortex_mx_ee_system_timer.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_cortex_mx_ee_utils.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_common_ee_hal_structs.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_eecfg.o .\CortexM3\ARM_GCC_541\Debug\CyDmac.o .\CortexM3\ARM_GCC_541\Debug\CyFlash.o .\CortexM3\ARM_GCC_541\Debug\CyLib.o .\CortexM3\ARM_GCC_541\Debug\cyPm.o .\CortexM3\ARM_GCC_541\Debug\CySpc.o .\CortexM3\ARM_GCC_541\Debug\cyutils.o .\CortexM3\ARM_GCC_541\Debug\UART_LOG.o .\CortexM3\ARM_GCC_541\Debug\UART_LOG_PM.o .\CortexM3\ARM_GCC_541\Debug\UART_LOG_INT.o .\CortexM3\ARM_GCC_541\Debug\UART_LOG_BOOT.o .\CortexM3\ARM_GCC_541\Debug\initial_bt_pressed.o .\CortexM3\ARM_GCC_541\Debug\UART_LOG_IntClock.o .\CortexM3\ARM_GCC_541\Debug\Sel_A.o .\CortexM3\ARM_GCC_541\Debug\Seg7_G.o .\CortexM3\ARM_GCC_541\Debug\Seg7_F.o .\CortexM3\ARM_GCC_541\Debug\Seg7_E.o .\CortexM3\ARM_GCC_541\Debug\Seg7_D.o .\CortexM3\ARM_GCC_541\Debug\Seg7_C.o .\CortexM3\ARM_GCC_541\Debug\Seg7_B.o .\CortexM3\ARM_GCC_541\Debug\Seg7_A.o .\CortexM3\ARM_GCC_541\Debug\Seg7_DP.o .\CortexM3\ARM_GCC_541\Debug\Button_1.o .\CortexM3\ARM_GCC_541\Debug\Button_2.o .\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Green.o .\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Green_PM.o .\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Blue.o .\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Blue_PM.o .\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Red.o .\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Red_PM.o .\CortexM3\ARM_GCC_541\Debug\PWM_Clock.o .\CortexM3\ARM_GCC_541\Debug\LED_Green.o .\CortexM3\ARM_GCC_541\Debug\LED_Red.o .\CortexM3\ARM_GCC_541\Debug\LED_Yellow.o .\CortexM3\ARM_GCC_541\Debug\RGB_Green.o .\CortexM3\ARM_GCC_541\Debug\RGB_Blue.o .\CortexM3\ARM_GCC_541\Debug\RGB_Red.o .\CortexM3\ARM_GCC_541\Debug\PWM_Green.o .\CortexM3\ARM_GCC_541\Debug\PWM_Green_PM.o .\CortexM3\ARM_GCC_541\Debug\PWM_Yellow.o .\CortexM3\ARM_GCC_541\Debug\PWM_Yellow_PM.o .\CortexM3\ARM_GCC_541\Debug\PWM_Red.o .\CortexM3\ARM_GCC_541\Debug\PWM_Red_PM.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_gnu_change_context_isr.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_gnu_irq_stack.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_gnu_multi_context.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_gnu_oo.o .\CortexM3\ARM_GCC_541\Debug\CyBootAsmGnu.o
+arm-none-eabi-ar.exe: creating .\CortexM3\ARM_GCC_541\Debug\ErikaOS_First_Setup_Proj.a
+arm-none-eabi-gcc.exe -Wl,--start-group -o C:\Users\majis\OneDrive\Documents\H_DA_PSOC\First_WS\ErikaOS_First_Setup_Proj.cydsn\CortexM3\ARM_GCC_541\Debug\ErikaOS_First_Setup_Proj.elf .\CortexM3\ARM_GCC_541\Debug\main.o .\CortexM3\ARM_GCC_541\Debug\ReactionGame.o .\CortexM3\ARM_GCC_541\Debug\ArcadianLights.o .\CortexM3\ARM_GCC_541\Debug\cyfitter_cfg.o .\CortexM3\ARM_GCC_541\Debug\cymetadata.o .\CortexM3\ARM_GCC_541\Debug\Cm3Start.o .\CortexM3\ARM_GCC_541\Debug\ErikaOS_First_Setup_Proj.a "C:\Program Files (x86)\Cypress\PSoC Creator\4.1\PSoC Creator\psoc\content\cycomponentlibrary\CyComponentLibrary.cylib\CortexM3\ARM_GCC_541\Debug\CyComponentLibrary.a" -mcpu=cortex-m3 -mthumb -L Generated_Source\PSoC5 -Wl,-Map,.\CortexM3\ARM_GCC_541\Debug/ErikaOS_First_Setup_Proj.map -T Generated_Source\PSoC5\cm3gcc.ld -specs=nano.specs -Wl,--gc-sections -g -ffunction-sections -Og -ffat-lto-objects -Wl,--end-group
+cyelftool.exe -C C:\Users\majis\OneDrive\Documents\H_DA_PSOC\First_WS\ErikaOS_First_Setup_Proj.cydsn\CortexM3\ARM_GCC_541\Debug\ErikaOS_First_Setup_Proj.elf --flash_row_size 256 --flash_size 262144 --flash_offset 0x00000000
+cyelftool.exe -S C:\Users\majis\OneDrive\Documents\H_DA_PSOC\First_WS\ErikaOS_First_Setup_Proj.cydsn\CortexM3\ARM_GCC_541\Debug\ErikaOS_First_Setup_Proj.elf
+Flash used: 13782 of 262144 bytes (5.3%).
+SRAM used: 11881 of 65536 bytes (18.1%). Stack: 2048 bytes. Heap: 128 bytes.
+--------------- Build Succeeded: 12/15/2026 11:39:35 ---------------
