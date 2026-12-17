@@ -1,9 +1,9 @@
 /**
 * \file ArcadianLights.c
 * \author Soumadeep Maji
-* \date <date>
+* \date 20/11/2026
 *
-* \brief <Symbolic File name>
+* \brief ArcadianLights
 *
 * \copyright Copyright �2016
 * Department of electrical engineering and information technology, Hochschule Darmstadt - University of applied sciences (h_da). All Rights Reserved.

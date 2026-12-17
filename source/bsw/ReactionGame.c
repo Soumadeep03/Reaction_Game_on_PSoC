@@ -1,9 +1,9 @@
 /**
 * \file ReactionGame.c
 * \author Soumadeep Maji
-* \date <date>
+* \date 20/11/2026
 *
-* \brief <Symbolic File name>
+* \brief ReactionGame
 *
 * \copyright Copyright �2016
 * Department of electrical engineering and information technology, Hochschule Darmstadt - University of applied sciences (h_da). All Rights Reserved.
@@ -63,14 +63,24 @@ static boolean_t isCorrectButtonPressed();
 
 boolean_t isCorrectButtonPressed()
 {
-    if((randomNumber1Or2==1 && isButton1Pressed) || (randomNumber1Or2==2 && isButton2Pressed))
+    boolean_t flag=FALSE;
+    if(isButton1Pressed && isButton2Pressed)
     {
-        return TRUE;
+        flag=FALSE;
+    }
+    else if((randomNumber1Or2==1 && isButton1Pressed))
+    {
+        flag=TRUE;
+    }
+    else if((randomNumber1Or2==2 && isButton2Pressed))
+    {
+        flag=TRUE;
     }
     else
     {
-        return FALSE;
+        flag=FALSE;
     }
+    return flag;
 }
 /**
 ISR is called when the Button_1 or Button_2 on the labBoard is pressed.

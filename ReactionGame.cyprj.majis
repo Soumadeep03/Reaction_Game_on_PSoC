@@ -11,420 +11,6 @@
 <CyGuid_f44455c5-3770-4452-b988-0a7a7ff46256 type_name="CyDesigner.Common.ProjMgmt.Model.CyConfigDependencies" version="1">
 <dependency_info name="c9323d49-d323-40b8-9b59-cc008d68a989@Debug@CortexM3" xml_contents_version="2">
 <CyGuid_1173175f-1b9b-4ad4-a065-754a48a27021 type_name="CyDesigner.Common.Base.CyFileDeps" version="1">
-<file name=".\CortexM3\ARM_GCC_541\Debug\ReactionGame.o">
-<dep name=".\Generated_Source\PSoC5\Button_1.h" />
-<dep name=".\Generated_Source\PSoC5\Button_1_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Button_2.h" />
-<dep name=".\Generated_Source\PSoC5\Button_2_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\CyDmac.h" />
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_irqstub.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq_cng_cont.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee.h" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_api.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_api.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_tracing.h" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
-<dep name=".\Generated_Source\PSoC5\LED_Green.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Green_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Red.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Red_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Yellow.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Yellow_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Clock.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Green.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Red.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Yellow.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Blue.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Blue_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Green.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Green_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Red.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Red_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_A.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_A_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_B.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_B_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_C.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_C_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_D.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_DP.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_DP_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_D_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_E.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_E_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_F.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_F_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_G.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_G_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Sel_A.h" />
-<dep name=".\Generated_Source\PSoC5\Sel_A_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG_IntClock.h" />
-<dep name=".\Generated_Source\PSoC5\cmsis_armcc.h" />
-<dep name=".\Generated_Source\PSoC5\cmsis_compiler.h" />
-<dep name=".\Generated_Source\PSoC5\cmsis_gcc.h" />
-<dep name=".\Generated_Source\PSoC5\core_cm3.h" />
-<dep name=".\Generated_Source\PSoC5\core_cm3_psoc5.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cydisabledsheets.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-<dep name=".\Generated_Source\PSoC5\initial_bt_pressed.h" />
-<dep name=".\Generated_Source\PSoC5\project.h" />
-<dep name=".\source\bsw\ReactionGame.c" />
-<dep name=".\source\bsw\ReactionGame.h" />
-<dep name=".\source\bsw\derivate.h" />
-<dep name=".\source\bsw\global.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\Button_1.h" />
-<file name=".\Generated_Source\PSoC5\Button_1_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Button_2.h" />
-<file name=".\Generated_Source\PSoC5\Button_2_aliases.h" />
-<file name=".\Generated_Source\PSoC5\CyDmac.h" />
-<file name=".\Generated_Source\PSoC5\CyFlash.h" />
-<file name=".\Generated_Source\PSoC5\CyLib.h" />
-<file name=".\Generated_Source\PSoC5\CySpc.h" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_irqstub.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq_cng_cont.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee.h" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_api.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_irq.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_api.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_tracing.h" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
-<file name=".\Generated_Source\PSoC5\LED_Green.h" />
-<file name=".\Generated_Source\PSoC5\LED_Green_aliases.h" />
-<file name=".\Generated_Source\PSoC5\LED_Red.h" />
-<file name=".\Generated_Source\PSoC5\LED_Red_aliases.h" />
-<file name=".\Generated_Source\PSoC5\LED_Yellow.h" />
-<file name=".\Generated_Source\PSoC5\LED_Yellow_aliases.h" />
-<file name=".\Generated_Source\PSoC5\PWM_Clock.h" />
-<file name=".\Generated_Source\PSoC5\PWM_Green.h" />
-<file name=".\Generated_Source\PSoC5\PWM_Red.h" />
-<file name=".\Generated_Source\PSoC5\PWM_Yellow.h" />
-<file name=".\Generated_Source\PSoC5\RGB_Blue.h" />
-<file name=".\Generated_Source\PSoC5\RGB_Blue_aliases.h" />
-<file name=".\Generated_Source\PSoC5\RGB_Green.h" />
-<file name=".\Generated_Source\PSoC5\RGB_Green_aliases.h" />
-<file name=".\Generated_Source\PSoC5\RGB_PWM_Blue.h" />
-<file name=".\Generated_Source\PSoC5\RGB_PWM_Green.h" />
-<file name=".\Generated_Source\PSoC5\RGB_PWM_Red.h" />
-<file name=".\Generated_Source\PSoC5\RGB_Red.h" />
-<file name=".\Generated_Source\PSoC5\RGB_Red_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_A.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_A_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_B.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_B_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_C.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_C_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_D.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_DP.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_DP_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_D_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_E.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_E_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_F.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_F_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_G.h" />
-<file name=".\Generated_Source\PSoC5\Seg7_G_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Sel_A.h" />
-<file name=".\Generated_Source\PSoC5\Sel_A_aliases.h" />
-<file name=".\Generated_Source\PSoC5\UART_LOG.h" />
-<file name=".\Generated_Source\PSoC5\UART_LOG_IntClock.h" />
-<file name=".\Generated_Source\PSoC5\cmsis_armcc.h" />
-<file name=".\Generated_Source\PSoC5\cmsis_compiler.h" />
-<file name=".\Generated_Source\PSoC5\cmsis_gcc.h" />
-<file name=".\Generated_Source\PSoC5\core_cm3.h" />
-<file name=".\Generated_Source\PSoC5\core_cm3_psoc5.h" />
-<file name=".\Generated_Source\PSoC5\cyPm.h" />
-<file name=".\Generated_Source\PSoC5\cydevice.h" />
-<file name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<file name=".\Generated_Source\PSoC5\cydisabledsheets.h" />
-<file name=".\Generated_Source\PSoC5\cyfitter.h" />
-<file name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
-<file name=".\Generated_Source\PSoC5\cypins.h" />
-<file name=".\Generated_Source\PSoC5\cytypes.h" />
-<file name=".\Generated_Source\PSoC5\initial_bt_pressed.h" />
-<file name=".\Generated_Source\PSoC5\project.h" />
-<file name=".\source\bsw\ReactionGame.c" />
-<file name=".\source\bsw\ReactionGame.h" />
-<file name=".\source\bsw\derivate.h" />
-<file name=".\source\bsw\global.h" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\main.o">
-<dep name=".\Generated_Source\PSoC5\Button_1.h" />
-<dep name=".\Generated_Source\PSoC5\Button_1_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Button_2.h" />
-<dep name=".\Generated_Source\PSoC5\Button_2_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\CyDmac.h" />
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_irqstub.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq_cng_cont.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee.h" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_api.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_api.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_tracing.h" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
-<dep name=".\Generated_Source\PSoC5\LED_Green.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Green_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Red.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Red_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Yellow.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Yellow_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Clock.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Green.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Red.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Yellow.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Blue.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Blue_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Green.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Green_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Red.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Red_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_A.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_A_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_B.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_B_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_C.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_C_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_D.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_DP.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_DP_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_D_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_E.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_E_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_F.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_F_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_G.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_G_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Sel_A.h" />
-<dep name=".\Generated_Source\PSoC5\Sel_A_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG_IntClock.h" />
-<dep name=".\Generated_Source\PSoC5\cmsis_armcc.h" />
-<dep name=".\Generated_Source\PSoC5\cmsis_compiler.h" />
-<dep name=".\Generated_Source\PSoC5\cmsis_gcc.h" />
-<dep name=".\Generated_Source\PSoC5\core_cm3.h" />
-<dep name=".\Generated_Source\PSoC5\core_cm3_psoc5.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cydisabledsheets.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-<dep name=".\Generated_Source\PSoC5\initial_bt_pressed.h" />
-<dep name=".\Generated_Source\PSoC5\project.h" />
-<dep name=".\source\bsw\derivate.h" />
-<dep name=".\source\bsw\global.h" />
-<dep name=".\source\asw\main.c" />
-</file>
-<file name=".\source\asw\main.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\ArcadianLights.o">
-<dep name=".\Generated_Source\PSoC5\Button_1.h" />
-<dep name=".\Generated_Source\PSoC5\Button_1_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Button_2.h" />
-<dep name=".\Generated_Source\PSoC5\Button_2_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\CyDmac.h" />
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_irqstub.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq_cng_cont.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee.h" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_api.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_api.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_tracing.h" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
-<dep name=".\Generated_Source\PSoC5\LED_Green.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Green_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Red.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Red_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Yellow.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Yellow_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Clock.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Green.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Red.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Yellow.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Blue.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Blue_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Green.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Green_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Red.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Red_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_A.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_A_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_B.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_B_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_C.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_C_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_D.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_DP.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_DP_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_D_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_E.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_E_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_F.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_F_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_G.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_G_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Sel_A.h" />
-<dep name=".\Generated_Source\PSoC5\Sel_A_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG_IntClock.h" />
-<dep name=".\Generated_Source\PSoC5\cmsis_armcc.h" />
-<dep name=".\Generated_Source\PSoC5\cmsis_compiler.h" />
-<dep name=".\Generated_Source\PSoC5\cmsis_gcc.h" />
-<dep name=".\Generated_Source\PSoC5\core_cm3.h" />
-<dep name=".\Generated_Source\PSoC5\core_cm3_psoc5.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cydisabledsheets.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-<dep name=".\Generated_Source\PSoC5\initial_bt_pressed.h" />
-<dep name=".\Generated_Source\PSoC5\project.h" />
-<dep name=".\source\bsw\ArcadianLights.c" />
-<dep name=".\source\bsw\ArcadianLights.h" />
-<dep name=".\source\bsw\derivate.h" />
-<dep name=".\source\bsw\global.h" />
-</file>
-<file name=".\source\bsw\ArcadianLights.c" />
-<file name=".\source\bsw\ArcadianLights.h" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_eecfg.o">
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_irqstub.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq_cng_cont.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee.h" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_api.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_api.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.c" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_resource_priorities.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_task_priorities.inc" />
-</file>
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.c" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_resource_priorities.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_task_priorities.inc" />
 <file name=".\CortexM3\ARM_GCC_541\Debug\Button_1.o">
 <dep name=".\Generated_Source\PSoC5\Button_1.c" />
 <dep name=".\Generated_Source\PSoC5\Button_1.h" />
@@ -436,6 +22,13 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Button_1.c" />
+<file name=".\Generated_Source\PSoC5\Button_1.h" />
+<file name=".\Generated_Source\PSoC5\Button_1_aliases.h" />
+<file name=".\Generated_Source\PSoC5\cydevice.h" />
+<file name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<file name=".\Generated_Source\PSoC5\cyfitter.h" />
+<file name=".\Generated_Source\PSoC5\cypins.h" />
+<file name=".\Generated_Source\PSoC5\cytypes.h" />
 <file name=".\CortexM3\ARM_GCC_541\Debug\Button_2.o">
 <dep name=".\Generated_Source\PSoC5\Button_2.c" />
 <dep name=".\Generated_Source\PSoC5\Button_2.h" />
@@ -447,6 +40,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Button_2.c" />
+<file name=".\Generated_Source\PSoC5\Button_2.h" />
+<file name=".\Generated_Source\PSoC5\Button_2_aliases.h" />
 <file name=".\CortexM3\ARM_GCC_541\Debug\Cm3Start.o">
 <dep name=".\Generated_Source\PSoC5\Cm3Start.c" />
 <dep name=".\Generated_Source\PSoC5\CyDmac.h" />
@@ -461,6 +56,12 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Cm3Start.c" />
+<file name=".\Generated_Source\PSoC5\CyDmac.h" />
+<file name=".\Generated_Source\PSoC5\CyFlash.h" />
+<file name=".\Generated_Source\PSoC5\CyLib.h" />
+<file name=".\Generated_Source\PSoC5\CySpc.h" />
+<file name=".\Generated_Source\PSoC5\cyPm.h" />
+<file name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
 <file name=".\CortexM3\ARM_GCC_541\Debug\CyDmac.o">
 <dep name=".\Generated_Source\PSoC5\CyDmac.c" />
 <dep name=".\Generated_Source\PSoC5\CyDmac.h" />
@@ -510,538 +111,6 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\CySpc.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_cortex_mx_ee_utils.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_irqstub.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_internal.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq_cng_cont.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_utils.c" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_internal.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_internal.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_internal.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cylib.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_internal.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_utils.c" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_internal.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_internal.inc" />
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_internal.inc" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_startos.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_internal.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_internal.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_internal.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_internal.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_startos.c" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_tracing.h" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
-<dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_startos.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\LED_Green.o">
-<dep name=".\Generated_Source\PSoC5\LED_Green.c" />
-<dep name=".\Generated_Source\PSoC5\LED_Green.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Green_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\LED_Green.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\LED_Red.o">
-<dep name=".\Generated_Source\PSoC5\LED_Red.c" />
-<dep name=".\Generated_Source\PSoC5\LED_Red.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Red_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\LED_Red.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\LED_Yellow.o">
-<dep name=".\Generated_Source\PSoC5\LED_Yellow.c" />
-<dep name=".\Generated_Source\PSoC5\LED_Yellow.h" />
-<dep name=".\Generated_Source\PSoC5\LED_Yellow_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\LED_Yellow.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Clock.o">
-<dep name=".\Generated_Source\PSoC5\PWM_Clock.c" />
-<dep name=".\Generated_Source\PSoC5\PWM_Clock.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\PWM_Clock.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Green.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Green.c" />
-<dep name=".\Generated_Source\PSoC5\PWM_Green.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\PWM_Green.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Green_PM.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Green.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Green_PM.c" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\PWM_Green_PM.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Red.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Red.c" />
-<dep name=".\Generated_Source\PSoC5\PWM_Red.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\PWM_Red.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Red_PM.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Red.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Red_PM.c" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\PWM_Red_PM.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Yellow.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Yellow.c" />
-<dep name=".\Generated_Source\PSoC5\PWM_Yellow.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\PWM_Yellow.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Yellow_PM.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Yellow.h" />
-<dep name=".\Generated_Source\PSoC5\PWM_Yellow_PM.c" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\PWM_Yellow_PM.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_Blue.o">
-<dep name=".\Generated_Source\PSoC5\RGB_Blue.c" />
-<dep name=".\Generated_Source\PSoC5\RGB_Blue.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Blue_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\RGB_Blue.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_Green.o">
-<dep name=".\Generated_Source\PSoC5\RGB_Green.c" />
-<dep name=".\Generated_Source\PSoC5\RGB_Green.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Green_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\RGB_Green.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Blue.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue.c" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\RGB_PWM_Blue.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Blue_PM.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue_PM.c" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\RGB_PWM_Blue_PM.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Green.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green.c" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\RGB_PWM_Green.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Green_PM.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green_PM.c" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\RGB_PWM_Green_PM.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Red.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red.c" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\RGB_PWM_Red.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Red_PM.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red_PM.c" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\RGB_PWM_Red_PM.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_Red.o">
-<dep name=".\Generated_Source\PSoC5\RGB_Red.c" />
-<dep name=".\Generated_Source\PSoC5\RGB_Red.h" />
-<dep name=".\Generated_Source\PSoC5\RGB_Red_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\RGB_Red.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_A.o">
-<dep name=".\Generated_Source\PSoC5\Seg7_A.c" />
-<dep name=".\Generated_Source\PSoC5\Seg7_A.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_A_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\Seg7_A.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_B.o">
-<dep name=".\Generated_Source\PSoC5\Seg7_B.c" />
-<dep name=".\Generated_Source\PSoC5\Seg7_B.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_B_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\Seg7_B.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_C.o">
-<dep name=".\Generated_Source\PSoC5\Seg7_C.c" />
-<dep name=".\Generated_Source\PSoC5\Seg7_C.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_C_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\Seg7_C.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_D.o">
-<dep name=".\Generated_Source\PSoC5\Seg7_D.c" />
-<dep name=".\Generated_Source\PSoC5\Seg7_D.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_D_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\Seg7_D.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_DP.o">
-<dep name=".\Generated_Source\PSoC5\Seg7_DP.c" />
-<dep name=".\Generated_Source\PSoC5\Seg7_DP.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_DP_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\Seg7_DP.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_E.o">
-<dep name=".\Generated_Source\PSoC5\Seg7_E.c" />
-<dep name=".\Generated_Source\PSoC5\Seg7_E.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_E_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\Seg7_E.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_F.o">
-<dep name=".\Generated_Source\PSoC5\Seg7_F.c" />
-<dep name=".\Generated_Source\PSoC5\Seg7_F.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_F_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\Seg7_F.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_G.o">
-<dep name=".\Generated_Source\PSoC5\Seg7_G.c" />
-<dep name=".\Generated_Source\PSoC5\Seg7_G.h" />
-<dep name=".\Generated_Source\PSoC5\Seg7_G_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\Seg7_G.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\Sel_A.o">
-<dep name=".\Generated_Source\PSoC5\Sel_A.c" />
-<dep name=".\Generated_Source\PSoC5\Sel_A.h" />
-<dep name=".\Generated_Source\PSoC5\Sel_A_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\Sel_A.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\UART_LOG.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG.c" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG_IntClock.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\UART_LOG.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\UART_LOG_BOOT.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG_BOOT.c" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\UART_LOG_BOOT.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\UART_LOG_INT.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG_INT.c" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\UART_LOG_INT.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\UART_LOG_IntClock.o">
-<dep name=".\Generated_Source\PSoC5\UART_LOG_IntClock.c" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG_IntClock.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\UART_LOG_IntClock.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\UART_LOG_PM.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
-<dep name=".\Generated_Source\PSoC5\UART_LOG_PM.c" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\UART_LOG_PM.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\cyPm.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.c" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\cyPm.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\cyfitter_cfg.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter_cfg.c" />
-<dep name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\cyfitter_cfg.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\cymetadata.o">
-<dep name=".\Generated_Source\PSoC5\cymetadata.c" />
-</file>
-<file name=".\Generated_Source\PSoC5\cymetadata.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\cyutils.o">
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-<dep name=".\Generated_Source\PSoC5\cyutils.c" />
-</file>
-<file name=".\Generated_Source\PSoC5\cyutils.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\initial_bt_pressed.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-<dep name=".\Generated_Source\PSoC5\initial_bt_pressed.c" />
-<dep name=".\Generated_Source\PSoC5\initial_bt_pressed.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\initial_bt_pressed.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\CyBootAsmGnu.o">
-<dep name=".\Generated_Source\PSoC5\CyBootAsmGnu.s" />
-<dep name=".\Generated_Source\PSoC5\cydevicegnu.inc" />
-<dep name=".\Generated_Source\PSoC5\cydevicegnu_trm.inc" />
-<dep name=".\Generated_Source\PSoC5\cyfittergnu.inc" />
-</file>
-<file name=".\Generated_Source\PSoC5\CyBootAsmGnu.s" />
-<file name=".\Generated_Source\PSoC5\cydevicegnu.inc" />
-<file name=".\Generated_Source\PSoC5\cydevicegnu_trm.inc" />
-<file name=".\Generated_Source\PSoC5\cyfittergnu.inc" />
 <file name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_common_ee_hal_structs.o">
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
@@ -1068,7 +137,30 @@
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
 </file>
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
 <file name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.c" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_internal.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_internal.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_internal.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_internal.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
 <file name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_cortex_mx_ee_context.o">
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
@@ -1129,7 +221,54 @@
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
 </file>
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_irqstub.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq_cng_cont.inc" />
 <file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_system_timer.c" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee.h" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_api.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_irq.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_api.inc" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_cortex_mx_ee_utils.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_irqstub.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_internal.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq_cng_cont.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_utils.c" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_internal.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_internal.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_internal.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cylib.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_utils.c" />
 <file name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_activate.o">
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
@@ -1185,6 +324,7 @@
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
 </file>
 <file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_alcancel.c" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_tracing.h" />
 <file name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_alget.o">
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
@@ -1951,6 +1091,42 @@
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
 </file>
 <file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_shtdown.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_startos.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_internal.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_internal.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_internal.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_internal.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_startos.c" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_tracing.h" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_startos.c" />
 <file name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_terminat.o">
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
@@ -2116,131 +1292,830 @@
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
 </file>
 <file name=".\Generated_Source\PSoC5\ErikaOS_1_ee_ulockres.c" />
-<file name=".\Generated_Source\PSoC5\Sel_B.h" />
-<file name=".\Generated_Source\PSoC5\Sel_B_aliases.h" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\Sel_B.o">
-<dep name=".\Generated_Source\PSoC5\Sel_B.c" />
-<dep name=".\Generated_Source\PSoC5\Sel_B.h" />
-<dep name=".\Generated_Source\PSoC5\Sel_B_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_eecfg.o">
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_irqstub.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq_cng_cont.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee.h" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_api.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_api.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.c" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_resource_priorities.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_task_priorities.inc" />
+</file>
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.c" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_resource_priorities.inc" />
+<file name=".\Generated_Source\PSoC5\ErikaOS_1_task_priorities.inc" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\LED_Green.o">
+<dep name=".\Generated_Source\PSoC5\LED_Green.c" />
+<dep name=".\Generated_Source\PSoC5\LED_Green.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Green_aliases.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
 <dep name=".\Generated_Source\PSoC5\cyfitter.h" />
 <dep name=".\Generated_Source\PSoC5\cypins.h" />
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
-<file name=".\Generated_Source\PSoC5\Sel_B.c" />
-<file name=".\Generated_Source\PSoC5\initial_bt_pressed_1.h" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\initial_bt_pressed_1.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-<dep name=".\Generated_Source\PSoC5\initial_bt_pressed_1.c" />
-<dep name=".\Generated_Source\PSoC5\initial_bt_pressed_1.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\initial_bt_pressed_1.c" />
-<file name=".\source\bsw\cyapicallbacks.h" />
-<file name=".\ReactionGame.c" />
-<file name=".\ReactionGame.h" />
-<file name=".\derivate.h" />
-<file name=".\global.h" />
-<file name=".\main.c" />
-<file name=".\cyapicallbacks.h" />
-<file name=".\Generated_Source\PSoC5\Pin_1.h" />
-<file name=".\Generated_Source\PSoC5\Pin_1_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_2.h" />
-<file name=".\Generated_Source\PSoC5\Pin_2_aliases.h" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\Pin_1.o">
-<dep name=".\Generated_Source\PSoC5\Pin_1.c" />
-<dep name=".\Generated_Source\PSoC5\Pin_1.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_1_aliases.h" />
+<file name=".\Generated_Source\PSoC5\LED_Green.c" />
+<file name=".\Generated_Source\PSoC5\LED_Green.h" />
+<file name=".\Generated_Source\PSoC5\LED_Green_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\LED_Red.o">
+<dep name=".\Generated_Source\PSoC5\LED_Red.c" />
+<dep name=".\Generated_Source\PSoC5\LED_Red.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Red_aliases.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
 <dep name=".\Generated_Source\PSoC5\cyfitter.h" />
 <dep name=".\Generated_Source\PSoC5\cypins.h" />
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
-<file name=".\Generated_Source\PSoC5\Pin_1.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\Pin_2.o">
-<dep name=".\Generated_Source\PSoC5\Pin_2.c" />
-<dep name=".\Generated_Source\PSoC5\Pin_2.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_2_aliases.h" />
+<file name=".\Generated_Source\PSoC5\LED_Red.c" />
+<file name=".\Generated_Source\PSoC5\LED_Red.h" />
+<file name=".\Generated_Source\PSoC5\LED_Red_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\LED_Yellow.o">
+<dep name=".\Generated_Source\PSoC5\LED_Yellow.c" />
+<dep name=".\Generated_Source\PSoC5\LED_Yellow.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Yellow_aliases.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
 <dep name=".\Generated_Source\PSoC5\cyfitter.h" />
 <dep name=".\Generated_Source\PSoC5\cypins.h" />
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
-<file name=".\Generated_Source\PSoC5\Pin_2.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\UART_1.o">
+<file name=".\Generated_Source\PSoC5\LED_Yellow.c" />
+<file name=".\Generated_Source\PSoC5\LED_Yellow.h" />
+<file name=".\Generated_Source\PSoC5\LED_Yellow_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Clock.o">
+<dep name=".\Generated_Source\PSoC5\PWM_Clock.c" />
+<dep name=".\Generated_Source\PSoC5\PWM_Clock.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\PWM_Clock.c" />
+<file name=".\Generated_Source\PSoC5\PWM_Clock.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Green.o">
 <dep name=".\Generated_Source\PSoC5\CyFlash.h" />
 <dep name=".\Generated_Source\PSoC5\CyLib.h" />
 <dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\UART_1.c" />
-<dep name=".\Generated_Source\PSoC5\UART_1.h" />
-<dep name=".\Generated_Source\PSoC5\UART_1_IntClock.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Green.c" />
+<dep name=".\Generated_Source\PSoC5\PWM_Green.h" />
 <dep name=".\Generated_Source\PSoC5\cyPm.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
 <dep name=".\Generated_Source\PSoC5\cyfitter.h" />
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
-<file name=".\Generated_Source\PSoC5\UART_1.c" />
-<file name=".\Generated_Source\PSoC5\UART_1.h" />
-<file name=".\Generated_Source\PSoC5\UART_1_IntClock.h" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\UART_1_BOOT.o">
+<file name=".\Generated_Source\PSoC5\PWM_Green.c" />
+<file name=".\Generated_Source\PSoC5\PWM_Green.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Green_PM.o">
 <dep name=".\Generated_Source\PSoC5\CyFlash.h" />
 <dep name=".\Generated_Source\PSoC5\CyLib.h" />
 <dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\UART_1.h" />
-<dep name=".\Generated_Source\PSoC5\UART_1_BOOT.c" />
+<dep name=".\Generated_Source\PSoC5\PWM_Green.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Green_PM.c" />
 <dep name=".\Generated_Source\PSoC5\cyPm.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
 <dep name=".\Generated_Source\PSoC5\cyfitter.h" />
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
-<file name=".\Generated_Source\PSoC5\UART_1_BOOT.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\UART_1_INT.o">
+<file name=".\Generated_Source\PSoC5\PWM_Green_PM.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Red.o">
 <dep name=".\Generated_Source\PSoC5\CyFlash.h" />
 <dep name=".\Generated_Source\PSoC5\CyLib.h" />
 <dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\UART_1.h" />
-<dep name=".\Generated_Source\PSoC5\UART_1_INT.c" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-<dep name=".\cyapicallbacks.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\UART_1_INT.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\UART_1_IntClock.o">
-<dep name=".\Generated_Source\PSoC5\UART_1_IntClock.c" />
-<dep name=".\Generated_Source\PSoC5\UART_1_IntClock.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\UART_1_IntClock.c" />
-<file name=".\CortexM3\ARM_GCC_541\Debug\UART_1_PM.o">
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\UART_1.h" />
-<dep name=".\Generated_Source\PSoC5\UART_1_PM.c" />
+<dep name=".\Generated_Source\PSoC5\PWM_Red.c" />
+<dep name=".\Generated_Source\PSoC5\PWM_Red.h" />
 <dep name=".\Generated_Source\PSoC5\cyPm.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
 <dep name=".\Generated_Source\PSoC5\cyfitter.h" />
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
-<file name=".\Generated_Source\PSoC5\UART_1_PM.c" />
+<file name=".\Generated_Source\PSoC5\PWM_Red.c" />
+<file name=".\Generated_Source\PSoC5\PWM_Red.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Red_PM.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Red.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Red_PM.c" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\PWM_Red_PM.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Yellow.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Yellow.c" />
+<dep name=".\Generated_Source\PSoC5\PWM_Yellow.h" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\PWM_Yellow.c" />
+<file name=".\Generated_Source\PSoC5\PWM_Yellow.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\PWM_Yellow_PM.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Yellow.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Yellow_PM.c" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\PWM_Yellow_PM.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_Blue.o">
+<dep name=".\Generated_Source\PSoC5\RGB_Blue.c" />
+<dep name=".\Generated_Source\PSoC5\RGB_Blue.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Blue_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\RGB_Blue.c" />
+<file name=".\Generated_Source\PSoC5\RGB_Blue.h" />
+<file name=".\Generated_Source\PSoC5\RGB_Blue_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_Green.o">
+<dep name=".\Generated_Source\PSoC5\RGB_Green.c" />
+<dep name=".\Generated_Source\PSoC5\RGB_Green.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Green_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\RGB_Green.c" />
+<file name=".\Generated_Source\PSoC5\RGB_Green.h" />
+<file name=".\Generated_Source\PSoC5\RGB_Green_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Blue.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue.c" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue.h" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\RGB_PWM_Blue.c" />
+<file name=".\Generated_Source\PSoC5\RGB_PWM_Blue.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Blue_PM.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue_PM.c" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\RGB_PWM_Blue_PM.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Green.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green.c" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green.h" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\RGB_PWM_Green.c" />
+<file name=".\Generated_Source\PSoC5\RGB_PWM_Green.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Green_PM.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green_PM.c" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\RGB_PWM_Green_PM.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Red.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red.c" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red.h" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\RGB_PWM_Red.c" />
+<file name=".\Generated_Source\PSoC5\RGB_PWM_Red.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_PWM_Red_PM.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red_PM.c" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\RGB_PWM_Red_PM.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\RGB_Red.o">
+<dep name=".\Generated_Source\PSoC5\RGB_Red.c" />
+<dep name=".\Generated_Source\PSoC5\RGB_Red.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Red_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\RGB_Red.c" />
+<file name=".\Generated_Source\PSoC5\RGB_Red.h" />
+<file name=".\Generated_Source\PSoC5\RGB_Red_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_A.o">
+<dep name=".\Generated_Source\PSoC5\Seg7_A.c" />
+<dep name=".\Generated_Source\PSoC5\Seg7_A.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_A_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\Seg7_A.c" />
+<file name=".\Generated_Source\PSoC5\Seg7_A.h" />
+<file name=".\Generated_Source\PSoC5\Seg7_A_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_B.o">
+<dep name=".\Generated_Source\PSoC5\Seg7_B.c" />
+<dep name=".\Generated_Source\PSoC5\Seg7_B.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_B_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\Seg7_B.c" />
+<file name=".\Generated_Source\PSoC5\Seg7_B.h" />
+<file name=".\Generated_Source\PSoC5\Seg7_B_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_C.o">
+<dep name=".\Generated_Source\PSoC5\Seg7_C.c" />
+<dep name=".\Generated_Source\PSoC5\Seg7_C.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_C_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\Seg7_C.c" />
+<file name=".\Generated_Source\PSoC5\Seg7_C.h" />
+<file name=".\Generated_Source\PSoC5\Seg7_C_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_D.o">
+<dep name=".\Generated_Source\PSoC5\Seg7_D.c" />
+<dep name=".\Generated_Source\PSoC5\Seg7_D.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_D_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\Seg7_D.c" />
+<file name=".\Generated_Source\PSoC5\Seg7_D.h" />
+<file name=".\Generated_Source\PSoC5\Seg7_D_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_DP.o">
+<dep name=".\Generated_Source\PSoC5\Seg7_DP.c" />
+<dep name=".\Generated_Source\PSoC5\Seg7_DP.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_DP_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\Seg7_DP.c" />
+<file name=".\Generated_Source\PSoC5\Seg7_DP.h" />
+<file name=".\Generated_Source\PSoC5\Seg7_DP_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_E.o">
+<dep name=".\Generated_Source\PSoC5\Seg7_E.c" />
+<dep name=".\Generated_Source\PSoC5\Seg7_E.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_E_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\Seg7_E.c" />
+<file name=".\Generated_Source\PSoC5\Seg7_E.h" />
+<file name=".\Generated_Source\PSoC5\Seg7_E_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_F.o">
+<dep name=".\Generated_Source\PSoC5\Seg7_F.c" />
+<dep name=".\Generated_Source\PSoC5\Seg7_F.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_F_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\Seg7_F.c" />
+<file name=".\Generated_Source\PSoC5\Seg7_F.h" />
+<file name=".\Generated_Source\PSoC5\Seg7_F_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\Seg7_G.o">
+<dep name=".\Generated_Source\PSoC5\Seg7_G.c" />
+<dep name=".\Generated_Source\PSoC5\Seg7_G.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_G_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\Seg7_G.c" />
+<file name=".\Generated_Source\PSoC5\Seg7_G.h" />
+<file name=".\Generated_Source\PSoC5\Seg7_G_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\Sel_A.o">
+<dep name=".\Generated_Source\PSoC5\Sel_A.c" />
+<dep name=".\Generated_Source\PSoC5\Sel_A.h" />
+<dep name=".\Generated_Source\PSoC5\Sel_A_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\Sel_A.c" />
+<file name=".\Generated_Source\PSoC5\Sel_A.h" />
+<file name=".\Generated_Source\PSoC5\Sel_A_aliases.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\UART_LOG.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG.c" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG_IntClock.h" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\UART_LOG.c" />
+<file name=".\Generated_Source\PSoC5\UART_LOG.h" />
+<file name=".\Generated_Source\PSoC5\UART_LOG_IntClock.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\UART_LOG_BOOT.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG_BOOT.c" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\UART_LOG_BOOT.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\UART_LOG_INT.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG_INT.c" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\UART_LOG_INT.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\UART_LOG_IntClock.o">
+<dep name=".\Generated_Source\PSoC5\UART_LOG_IntClock.c" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG_IntClock.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\UART_LOG_IntClock.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\UART_LOG_PM.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG_PM.c" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\UART_LOG_PM.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\cyPm.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\cyPm.c" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\cyPm.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\cyfitter_cfg.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter_cfg.c" />
+<dep name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\cyfitter_cfg.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\cymetadata.o">
+<dep name=".\Generated_Source\PSoC5\cymetadata.c" />
+</file>
+<file name=".\Generated_Source\PSoC5\cymetadata.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\cyutils.o">
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+<dep name=".\Generated_Source\PSoC5\cyutils.c" />
+</file>
+<file name=".\Generated_Source\PSoC5\cyutils.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\initial_bt_pressed.o">
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+<dep name=".\Generated_Source\PSoC5\initial_bt_pressed.c" />
+<dep name=".\Generated_Source\PSoC5\initial_bt_pressed.h" />
+</file>
+<file name=".\Generated_Source\PSoC5\initial_bt_pressed.c" />
+<file name=".\Generated_Source\PSoC5\initial_bt_pressed.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\main.o">
+<dep name=".\Generated_Source\PSoC5\cmsis_armcc.h" />
+<dep name=".\Generated_Source\PSoC5\cmsis_compiler.h" />
+<dep name=".\Generated_Source\PSoC5\cmsis_gcc.h" />
+<dep name=".\Generated_Source\PSoC5\core_cm3.h" />
+<dep name=".\Generated_Source\PSoC5\core_cm3_psoc5.h" />
+<dep name=".\Generated_Source\PSoC5\cydisabledsheets.h" />
+<dep name=".\Generated_Source\PSoC5\project.h" />
+<dep name=".\source\bsw\derivate.h" />
+<dep name=".\source\bsw\global.h" />
+<dep name=".\Generated_Source\PSoC5\Button_1.h" />
+<dep name=".\Generated_Source\PSoC5\Button_1_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Button_2.h" />
+<dep name=".\Generated_Source\PSoC5\Button_2_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\CyDmac.h" />
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_irqstub.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq_cng_cont.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee.h" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_api.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_api.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_tracing.h" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
+<dep name=".\Generated_Source\PSoC5\LED_Green.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Green_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Red.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Red_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Yellow.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Yellow_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Clock.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Green.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Red.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Yellow.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Blue.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Blue_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Green.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Green_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Red.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Red_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_A.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_A_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_B.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_B_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_C.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_C_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_D.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_DP.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_DP_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_D_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_E.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_E_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_F.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_F_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_G.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_G_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Sel_A.h" />
+<dep name=".\Generated_Source\PSoC5\Sel_A_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG_IntClock.h" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+<dep name=".\Generated_Source\PSoC5\initial_bt_pressed.h" />
+<dep name=".\source\asw\main.c" />
+</file>
+<file name=".\Generated_Source\PSoC5\cmsis_armcc.h" />
+<file name=".\Generated_Source\PSoC5\cmsis_compiler.h" />
+<file name=".\Generated_Source\PSoC5\cmsis_gcc.h" />
+<file name=".\Generated_Source\PSoC5\core_cm3.h" />
+<file name=".\Generated_Source\PSoC5\core_cm3_psoc5.h" />
+<file name=".\Generated_Source\PSoC5\cydisabledsheets.h" />
+<file name=".\Generated_Source\PSoC5\project.h" />
+<file name=".\source\bsw\derivate.h" />
+<file name=".\source\bsw\global.h" />
+<file name=".\source\asw\main.c" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\ArcadianLights.o">
+<dep name=".\Generated_Source\PSoC5\cmsis_armcc.h" />
+<dep name=".\Generated_Source\PSoC5\cmsis_compiler.h" />
+<dep name=".\Generated_Source\PSoC5\cmsis_gcc.h" />
+<dep name=".\Generated_Source\PSoC5\core_cm3.h" />
+<dep name=".\Generated_Source\PSoC5\core_cm3_psoc5.h" />
+<dep name=".\Generated_Source\PSoC5\cydisabledsheets.h" />
+<dep name=".\Generated_Source\PSoC5\project.h" />
+<dep name=".\source\bsw\derivate.h" />
+<dep name=".\source\bsw\global.h" />
+<dep name=".\Generated_Source\PSoC5\Button_1.h" />
+<dep name=".\Generated_Source\PSoC5\Button_1_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Button_2.h" />
+<dep name=".\Generated_Source\PSoC5\Button_2_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\CyDmac.h" />
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_irqstub.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq_cng_cont.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee.h" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_api.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_api.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_tracing.h" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
+<dep name=".\Generated_Source\PSoC5\LED_Green.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Green_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Red.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Red_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Yellow.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Yellow_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Clock.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Green.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Red.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Yellow.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Blue.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Blue_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Green.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Green_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Red.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Red_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_A.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_A_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_B.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_B_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_C.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_C_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_D.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_DP.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_DP_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_D_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_E.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_E_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_F.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_F_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_G.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_G_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Sel_A.h" />
+<dep name=".\Generated_Source\PSoC5\Sel_A_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG_IntClock.h" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+<dep name=".\Generated_Source\PSoC5\initial_bt_pressed.h" />
+<dep name=".\source\bsw\ArcadianLights.c" />
+<dep name=".\source\bsw\ArcadianLights.h" />
+</file>
+<file name=".\source\bsw\ArcadianLights.c" />
+<file name=".\source\bsw\ArcadianLights.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\ReactionGame.o">
+<dep name=".\Generated_Source\PSoC5\cmsis_armcc.h" />
+<dep name=".\Generated_Source\PSoC5\cmsis_compiler.h" />
+<dep name=".\Generated_Source\PSoC5\cmsis_gcc.h" />
+<dep name=".\Generated_Source\PSoC5\core_cm3.h" />
+<dep name=".\Generated_Source\PSoC5\core_cm3_psoc5.h" />
+<dep name=".\Generated_Source\PSoC5\cydisabledsheets.h" />
+<dep name=".\Generated_Source\PSoC5\project.h" />
+<dep name=".\source\bsw\derivate.h" />
+<dep name=".\source\bsw\global.h" />
+<dep name=".\Generated_Source\PSoC5\Button_1.h" />
+<dep name=".\Generated_Source\PSoC5\Button_1_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Button_2.h" />
+<dep name=".\Generated_Source\PSoC5\Button_2_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\CyDmac.h" />
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ISR_definition.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_compiler_gcc.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_hal_structs.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_irqstub.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_primitives.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_common_ee_types.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_context.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_cpu.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_irq_cng_cont.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_nvic.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_cortex_mx_ee_systick.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee.h" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_api.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_kernel.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_as_timing_prot.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_api.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_common.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_inline.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_intfunc.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_irq.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_oo_kernel.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_rtdruid_versions.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_tracing.h" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_eecfg.inc" />
+<dep name=".\Generated_Source\PSoC5\ErikaOS_1_event_definition.inc" />
+<dep name=".\Generated_Source\PSoC5\LED_Green.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Green_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Red.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Red_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Yellow.h" />
+<dep name=".\Generated_Source\PSoC5\LED_Yellow_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Clock.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Green.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Red.h" />
+<dep name=".\Generated_Source\PSoC5\PWM_Yellow.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Blue.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Blue_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Green.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Green_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Blue.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Green.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_PWM_Red.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Red.h" />
+<dep name=".\Generated_Source\PSoC5\RGB_Red_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_A.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_A_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_B.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_B_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_C.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_C_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_D.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_DP.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_DP_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_D_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_E.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_E_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_F.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_F_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_G.h" />
+<dep name=".\Generated_Source\PSoC5\Seg7_G_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Sel_A.h" />
+<dep name=".\Generated_Source\PSoC5\Sel_A_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG.h" />
+<dep name=".\Generated_Source\PSoC5\UART_LOG_IntClock.h" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+<dep name=".\Generated_Source\PSoC5\initial_bt_pressed.h" />
+<dep name=".\source\bsw\ReactionGame.c" />
+<dep name=".\source\bsw\ReactionGame.h" />
+</file>
+<file name=".\source\bsw\ReactionGame.c" />
+<file name=".\source\bsw\ReactionGame.h" />
+<file name=".\CortexM3\ARM_GCC_541\Debug\CyBootAsmGnu.o">
+<dep name=".\Generated_Source\PSoC5\CyBootAsmGnu.s" />
+<dep name=".\Generated_Source\PSoC5\cydevicegnu.inc" />
+<dep name=".\Generated_Source\PSoC5\cydevicegnu_trm.inc" />
+<dep name=".\Generated_Source\PSoC5\cyfittergnu.inc" />
+</file>
+<file name=".\Generated_Source\PSoC5\CyBootAsmGnu.s" />
+<file name=".\Generated_Source\PSoC5\cydevicegnu.inc" />
+<file name=".\Generated_Source\PSoC5\cydevicegnu_trm.inc" />
+<file name=".\Generated_Source\PSoC5\cyfittergnu.inc" />
 <file name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_1_ee_gnu_change_context_isr.o">
 <dep name=".\Generated_Source\PSoC5\ErikaOS_1_ee_gnu_change_context_isr.s" />
 </file>
@@ -2265,7 +2140,7 @@
 <CyGuid_f44455c5-3770-4452-b988-0a7a7ff46256 type_name="CyDesigner.Common.ProjMgmt.Model.CyConfigDependencies" version="1">
 <dependency_info name="c9323d49-d323-40b8-9b59-cc008d68a989@Debug@CortexM3" xml_contents_version="2">
 <CyGuid_1173175f-1b9b-4ad4-a065-754a48a27021 type_name="CyDesigner.Common.Base.CyFileDeps" version="1">
-<file name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_First_Setup_Proj.hex">
+<file name=".\CortexM3\ARM_GCC_541\Debug\ReactionGame.hex">
 <dep name=".\CortexM3\ARM_GCC_541\Debug\main.o" />
 <dep name=".\CortexM3\ARM_GCC_541\Debug\ReactionGame.o" />
 <dep name=".\CortexM3\ARM_GCC_541\Debug\ArcadianLights.o" />
@@ -2361,7 +2236,7 @@
 <dep name=".\CortexM3\ARM_GCC_541\Debug\PWM_Yellow_PM.o" />
 <dep name=".\CortexM3\ARM_GCC_541\Debug\PWM_Red.o" />
 <dep name=".\CortexM3\ARM_GCC_541\Debug\PWM_Red_PM.o" />
-<dep name=".\CortexM3\ARM_GCC_541\Debug\ErikaOS_First_Setup_Proj.a" />
+<dep name=".\CortexM3\ARM_GCC_541\Debug\ReactionGame.a" />
 <dep name="${CyRoot}\psoc\content\cycomponentlibrary\CyComponentLibrary.cylib\CortexM3\ARM_GCC_541\Debug\CyComponentLibrary.a" />
 </file>
 </CyGuid_1173175f-1b9b-4ad4-a065-754a48a27021>
@@ -2374,7 +2249,9 @@
 <CyGuid_b0374e30-ce3a-47f2-ad85-821643292c68 type_name="CyDesigner.Common.ProjMgmt.Common.CyCmdLineData" version="2">
 <genericCmdLineData>
 <name v="c9323d49-d323-40b8-9b59-cc008d68a989@Debug@CortexM3">
-<name_val_pair name="main.c" v="-mcpu=cortex-m3 -mthumb -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
+<name_val_pair name="source\asw\main.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
+<name_val_pair name="source\bsw\ReactionGame.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
+<name_val_pair name="source\bsw\ArcadianLights.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\cyfitter_cfg.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\cymetadata.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\ErikaOS_1_ee_activate.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
@@ -2431,23 +2308,13 @@
 <name_val_pair name="Generated_Source\PSoC5\cyPm.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\CySpc.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\cyutils.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="C:\Users\majis\OneDrive\Documents\H_DA_PSOC\First_WS\ErikaOS_First_Setup_Proj.cydsn\CortexM3\ARM_GCC_541\Debug\ErikaOS_First_Setup_Proj.hex" v="-mcpu=cortex-m3 -mthumb -L Generated_Source\PSoC5 -Wl,-Map,${OutputDir}/${ProjectShortName}.map -T Generated_Source\PSoC5\cm3gcc.ld -specs=nano.specs -Wl,--gc-sections -g -ffunction-sections -Og -ffat-lto-objects" />
-<name_val_pair name="Generated_Source\PSoC5\UART_1.c" v="-mcpu=cortex-m3 -mthumb -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="Generated_Source\PSoC5\UART_1_PM.c" v="-mcpu=cortex-m3 -mthumb -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="Generated_Source\PSoC5\UART_1_INT.c" v="-mcpu=cortex-m3 -mthumb -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="Generated_Source\PSoC5\UART_1_BOOT.c" v="-mcpu=cortex-m3 -mthumb -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="Generated_Source\PSoC5\UART_1_IntClock.c" v="-mcpu=cortex-m3 -mthumb -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\UART_LOG.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\UART_LOG_PM.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\UART_LOG_INT.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\UART_LOG_BOOT.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\initial_bt_pressed.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="Generated_Source\PSoC5\Pin_1.c" v="-mcpu=cortex-m3 -mthumb -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="Generated_Source\PSoC5\Pin_2.c" v="-mcpu=cortex-m3 -mthumb -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="Generated_Source\PSoC5\initial_bt_pressed_1.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\UART_LOG_IntClock.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\Sel_A.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="Generated_Source\PSoC5\Sel_B.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\Seg7_G.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\Seg7_F.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\Seg7_E.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
@@ -2456,13 +2323,8 @@
 <name_val_pair name="Generated_Source\PSoC5\Seg7_B.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\Seg7_A.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\Seg7_DP.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="ReactionGame.c" v="-mcpu=cortex-m3 -mthumb -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\Button_1.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\Button_2.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="source\asw\main.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="source\bsw\ReactionGame.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="ArcadianLights.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
-<name_val_pair name="source\bsw\ArcadianLights.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\RGB_PWM_Green.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\RGB_PWM_Green_PM.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\RGB_PWM_Blue.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
@@ -2482,9 +2344,10 @@
 <name_val_pair name="Generated_Source\PSoC5\PWM_Yellow_PM.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\PWM_Red.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
 <name_val_pair name="Generated_Source\PSoC5\PWM_Red_PM.c" v="-mcpu=cortex-m3 -mthumb -I.\source\asw -I.\source\bsw -I. -IGenerated_Source\PSoC5 -Wa,-alh=${OutputDir}/${CompileFile}.lst -g -D DEBUG -D CY_CORE_ID=0 -Wall -ffunction-sections -ffat-lto-objects -Og" />
+<name_val_pair name="C:\Users\majis\OneDrive\Documents\H_DA_PSOC\First_WS\ReactionGame.cydsn\CortexM3\ARM_GCC_541\Debug\ReactionGame.hex" v="-mcpu=cortex-m3 -mthumb -L Generated_Source\PSoC5 -Wl,-Map,${OutputDir}/${ProjectShortName}.map -T Generated_Source\PSoC5\cm3gcc.ld -specs=nano.specs -Wl,--gc-sections -g -ffunction-sections -Og -ffat-lto-objects" />
 </name>
 </genericCmdLineData>
-<codeGenCmdLineTag v="-.appdatapath &quot;C:\Users\majis\AppData\Local\Cypress Semiconductor\PSoC Creator\4.1&quot; -.fdsnotice -.fdswarpdepfile=warp_dependencies.txt -.fdselabdepfile=elab_dependencies.txt -.fdsbldfile=generated_files.txt -.fdsreffile=referenced_files.txt -p C:\Users\majis\OneDrive\Documents\H_DA_PSOC\First_WS\ErikaOS_First_Setup_Proj.cydsn\ErikaOS_First_Setup_Proj.cyprj -d CY8C5888LTI-LP097 -s C:\Users\majis\OneDrive\Documents\H_DA_PSOC\First_WS\ErikaOS_First_Setup_Proj.cydsn\Generated_Source\PSoC5 -- -yv2 -q10 -ygs -o2 -v3 -.fftcfgtype=LE" />
+<codeGenCmdLineTag v="-.appdatapath &quot;C:\Users\majis\AppData\Local\Cypress Semiconductor\PSoC Creator\4.1&quot; -.fdsnotice -.fdswarpdepfile=warp_dependencies.txt -.fdselabdepfile=elab_dependencies.txt -.fdsbldfile=generated_files.txt -.fdsreffile=referenced_files.txt -p C:\Users\majis\OneDrive\Documents\H_DA_PSOC\First_WS\ReactionGame.cydsn\ReactionGame.cyprj -d CY8C5888LTI-LP097 -s C:\Users\majis\OneDrive\Documents\H_DA_PSOC\First_WS\ReactionGame.cydsn\Generated_Source\PSoC5 -- -yv2 -q10 -ygs -o2 -v3 -.fftcfgtype=LE" />
 </CyGuid_b0374e30-ce3a-47f2-ad85-821643292c68>
 </dataGuid>
 <dataGuid v="597c5b74-0c46-4204-8b7f-96f3570671dc">
@@ -2493,7 +2356,7 @@
 </CyGuid_597c5b74-0c46-4204-8b7f-96f3570671dc>
 </dataGuid>
 <dataGuid v="718b6b01-68ba-4a17-b632-d38dc61ebb3b">
-<CyGuid_718b6b01-68ba-4a17-b632-d38dc61ebb3b type_name="CyDesigner.Gde.Schematic.Symbolcatalog.CyComponentCatalogControl+CyCompCatalogData" version="1" tab="Cypress">
+<CyGuid_718b6b01-68ba-4a17-b632-d38dc61ebb3b type_name="CyDesigner.Gde.Schematic.Symbolcatalog.CyComponentCatalogControl+CyCompCatalogData" version="1" tab="RTOS">
 <tree_states_tab_names>
 <v>Cypress</v>
 <v>Off-Chip</v>
@@ -2540,7 +2403,7 @@
 <v>Off-Chip Component Catalog\Transistors</v>
 </VisibleNodeIds>
 </CyGuid_2a325b3b-c96a-4e9f-b7a0-2c44ecb5f237>
-<CyGuid_2a325b3b-c96a-4e9f-b7a0-2c44ecb5f237 type_name="CyDesigner.Common.Base.Controls.CyTreeViewState" version="1" SelectedNodeId="RTOS Component Catalog">
+<CyGuid_2a325b3b-c96a-4e9f-b7a0-2c44ecb5f237 type_name="CyDesigner.Common.Base.Controls.CyTreeViewState" version="1" SelectedNodeId="RTOS Component Catalog\ErikaOS\ErikaOS_v2_5_3 [v0.0]">
 <ExpandedNodeIds>
 <v>RTOS Component Catalog</v>
 <v>RTOS Component Catalog\ErikaOS</v>
@@ -2770,7 +2633,7 @@
 <v>${CyRoot}\psoc\content\CyPrimitives\cyprimitives.cylib\or_v1_0\or_v1_0.pdf</v>
 <v>${CyRoot}\psoc\content\CyPrimitives\cyprimitives.cylib\or_v1_0\or_v1_0.v</v>
 <v>${CyRoot}\psoc\content\CyPrimitives\cyprimitives.cylib\or_v1_0\Custom\custom.cs</v>
-<v>.\ErikaOS_First_Setup_Proj.cydwr</v>
+<v>.\ReactionGame.cydwr</v>
 <v>${CyRoot}\psoc\content\CyComponentLibrary\CyComponentLibrary.cylib\cy_boot_v5_60\PSoC5\API\cm3gcc.ld</v>
 <v>${CyRoot}\psoc\content\CyComponentLibrary\CyComponentLibrary.cylib\cy_boot_v5_60\PSoC5\API\Cm3RealView.scat</v>
 <v>${CyRoot}\psoc\content\CyComponentLibrary\CyComponentLibrary.cylib\cy_boot_v5_60\PSoC5\API\Cm3Start.c</v>
@@ -3036,9 +2899,9 @@
 <v>C:\Program Files (x86)\Cypress\PSoC Creator\4.1\PSoC Creator\warp\lib\common\stdlogic\rtlpkg.vif</v>
 <v>C:\Program Files (x86)\Cypress\PSoC Creator\4.1\PSoC Creator\warp\lib\common\stdlogic\cy_psoc3.vif</v>
 </warp_dep>
-<deps_time v="134414649178282201" />
+<deps_time v="134419899097330657" />
 <top_block v="TopDesign" />
-<last_generation v="0" />
+<last_generation v="101" />
 <pdl_path v="" />
 <sw_packages />
 </CyGuid_925cc1e1-309e-4e08-b0a1-09a83c35b157>
@@ -3046,7 +2909,7 @@
 <dataGuid v="769d31ea-68b1-4f0c-b90a-7c10a43ee563">
 <CyGuid_769d31ea-68b1-4f0c-b90a-7c10a43ee563 type_name="CyDesigner.Common.ProjMgmt.Model.CyLinkCustomData" version="1">
 <link_deps_times>
-<name_val_pair name="c9323d49-d323-40b8-9b59-cc008d68a989@Debug@CortexM3" v="134418047752030069" />
+<name_val_pair name="c9323d49-d323-40b8-9b59-cc008d68a989@Debug@CortexM3" v="134419899232583147" />
 </link_deps_times>
 </CyGuid_769d31ea-68b1-4f0c-b90a-7c10a43ee563>
 </dataGuid>
